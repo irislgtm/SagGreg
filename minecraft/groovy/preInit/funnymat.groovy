@@ -16,6 +16,19 @@ def MATERIAL_DEFS = [
         ],
         cable: [670, 12, 10],
         tool: [3.0d, 2.0d, 500, 3, 1.2d, 67]
+    ],
+    [
+        id: 32001,
+        name: 'certificate',
+        forms: ['ingot', 'liquid'],
+        color: 0xAB8D55,
+        flags: ['generate_plate', 'generate_rod', 'generate_gear', 'generate_frame'],
+        components: [
+            [material: 'obsidian', amount: 1],
+            [material: 'darmstadtium', amount: 1]
+        ],
+        cable: [128, 12, 10],
+        tool: [3.0d, 2.0d, 500, 3, 1.2d, 67]
     ]
 ]
 
