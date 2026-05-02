@@ -1,0 +1,7 @@
+﻿{
+  "id": "honed:gold_sword_head",
+  "inputItem": "ore:ingotGold",
+  "materialId": "honed:gold",
+  "outputPartType": "sword_head",
+  "tier": 0
+}

@@ -1,0 +1,13 @@
+﻿{
+  "id": "honed:stone_binder",
+  "inputItem": "minecraft:cobblestone",
+  "materialId": "honed:stone",
+  "outputPartType": "binder",
+  "pattern": [
+      "     ",
+      " ### ",
+      " # # ",
+      " ### ",
+      "     "
+  ]
+}

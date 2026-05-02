@@ -1,0 +1,5 @@
+{
+  "id": "honed:pickaxe",
+  "displayName": "Pickaxe",
+  "requiredParts": ["handle", "head", "binder"]
+}

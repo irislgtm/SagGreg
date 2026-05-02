@@ -1,0 +1,11 @@
+{
+  "id": "honed:thunderstrike",
+  "displayName": "Thunderstrike",
+  "description": "Calls lightning on hit during thunderstorms. 30s cooldown.",
+  "effectType": "THUNDERSTRIKE",
+  "params": { "chance": 0.25 },
+  "synergies": ["honed:infernal"],
+  "conflicts": ["honed:aquatic"],
+  "synergyMultiplier": 1.20,
+  "conflictMultiplier": 0.40
+}

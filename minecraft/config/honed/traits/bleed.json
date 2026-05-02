@@ -1,0 +1,11 @@
+{
+  "id": "honed:bleed",
+  "displayName": "Bleed",
+  "description": "Applies Wither I on hit. Bypasses armor.",
+  "effectType": "BLEED",
+  "params": { "duration": 80.0 },
+  "synergies": ["honed:venom", "honed:opportunist"],
+  "conflicts": [],
+  "synergyMultiplier": 1.25,
+  "conflictMultiplier": 0.50
+}

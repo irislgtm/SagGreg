@@ -1,0 +1,11 @@
+{
+  "id": "honed:autosmelt",
+  "displayName": "Autosmelt",
+  "description": "Raw drops are automatically smelted when mined.",
+  "effectType": "AUTOSMELT",
+  "params": {},
+  "synergies": ["honed:solar_powered"],
+  "conflicts": ["honed:fortunous"],
+  "synergyMultiplier": 1.10,
+  "conflictMultiplier": 0.50
+}

@@ -1,0 +1,11 @@
+{
+  "id": "honed:venom",
+  "displayName": "Venom",
+  "description": "Inflicts Poison II on hit for 5 seconds per level.",
+  "effectType": "VENOM",
+  "params": { "duration": 100.0 },
+  "synergies": ["honed:bleed"],
+  "conflicts": ["honed:infernal"],
+  "synergyMultiplier": 1.25,
+  "conflictMultiplier": 0.50
+}

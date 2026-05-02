@@ -1,0 +1,11 @@
+﻿{
+  "id": "honed:lifesteal",
+  "displayName": "Vampiric",
+  "description": "Heals attacker for a portion of damage dealt.",
+  "effectType": "LIFESTEAL",
+  "params": { "percent": 0.15 },
+  "synergies": ["honed:attack_bonus"],
+  "conflicts": [],
+  "synergyMultiplier": 1.2,
+  "conflictMultiplier": 0.5
+}

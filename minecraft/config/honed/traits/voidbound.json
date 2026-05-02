@@ -1,0 +1,11 @@
+{
+  "id": "honed:voidbound",
+  "displayName": "Voidbound",
+  "description": "Deals bonus magic damage to Endermen, Blazes, Shulkers and Wither Skeletons.",
+  "effectType": "VOIDBOUND",
+  "params": { "bonus": 2.5 },
+  "synergies": ["honed:bleed"],
+  "conflicts": [],
+  "synergyMultiplier": 1.15,
+  "conflictMultiplier": 0.50
+}

@@ -1,0 +1,11 @@
+{
+  "id": "honed:shattering",
+  "displayName": "Shattering",
+  "description": "Increases mining speed by 30% per level.",
+  "effectType": "SHATTERING",
+  "params": { "speedBonus": 0.30 },
+  "synergies": ["honed:grounded"],
+  "conflicts": ["honed:reinforced"],
+  "synergyMultiplier": 1.20,
+  "conflictMultiplier": 0.75
+}

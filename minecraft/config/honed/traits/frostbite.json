@@ -1,0 +1,11 @@
+{
+  "id": "honed:frostbite",
+  "displayName": "Frostbite",
+  "description": "Slows enemies with Slowness II on hit.",
+  "effectType": "FROSTBITE",
+  "params": { "duration": 80.0 },
+  "synergies": ["honed:opportunist"],
+  "conflicts": ["honed:infernal"],
+  "synergyMultiplier": 1.20,
+  "conflictMultiplier": 0.50
+}

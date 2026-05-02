@@ -1,0 +1,11 @@
+{
+  "id": "honed:experienced",
+  "displayName": "Experienced",
+  "description": "Grants bonus tool XP from mining and combat. Killing mobs grants vanilla XP.",
+  "effectType": "EXPERIENCED",
+  "params": { "mineXp": 2.0, "hitXp": 3.0 },
+  "synergies": ["honed:fortunous"],
+  "conflicts": [],
+  "synergyMultiplier": 1.20,
+  "conflictMultiplier": 0.50
+}

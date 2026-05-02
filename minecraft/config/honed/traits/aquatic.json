@@ -1,0 +1,11 @@
+{
+  "id": "honed:aquatic",
+  "displayName": "Aquatic",
+  "description": "Grants Haste and Water Breathing while submerged in water.",
+  "effectType": "AQUATIC",
+  "params": {},
+  "synergies": ["honed:frostbite"],
+  "conflicts": ["honed:infernal", "honed:thunderstrike", "honed:solar_powered"],
+  "synergyMultiplier": 1.15,
+  "conflictMultiplier": 0.40
+}

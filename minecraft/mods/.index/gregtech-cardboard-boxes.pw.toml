@@ -1,0 +1,17 @@
+filename = 'gtcardboard-0.1.1.jar'
+name = 'GregTech Cardboard Boxes'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.12.2', '1.12.2' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '0.1.1'
+
+[download]
+hash = '76733247f9bb1e5a28b122966e185d2a9983eb931b2c4116a1d96224520c929e1ce39bca0a06a6e5fac4256225c564d692d4f6bcff876a461e2fc30f50f93140'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/WegWksKK/versions/okx6MUbB/gtcardboard-0.1.1.jar'
+
+[update.modrinth]
+mod-id = 'WegWksKK'
+version = 'okx6MUbB'

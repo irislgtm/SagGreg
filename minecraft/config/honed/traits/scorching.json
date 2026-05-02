@@ -1,0 +1,11 @@
+﻿{
+  "id": "honed:scorching",
+  "displayName": "Scorching",
+  "description": "Sets targets on fire when hit.",
+  "effectType": "SCORCHING",
+  "params": { "duration": 3.0 },
+  "synergies": [],
+  "conflicts": ["honed:lifesteal"],
+  "synergyMultiplier": 1.2,
+  "conflictMultiplier": 0.75
+}

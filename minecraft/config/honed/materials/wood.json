@@ -1,0 +1,20 @@
+{
+  "id": "honed:wood",
+  "displayName": "Wood",
+  "tier": 0,
+  "processingType": "CARVE",
+  "color": "#B8945F",
+  "stats": {
+    "speed": 2.0,
+    "durability": 59,
+    "harvestLevel": 0,
+    "attackDamage": 3.0,
+    "attackSpeed": 1.4,
+    "enchantability": 15,
+    "handleMultiplier": 1.0
+  },
+  "traitIds": ["honed:xp_boost"],
+  "workingTempMin": 0,
+  "workingTempMax": 0,
+  "meltingTemp": 0
+}

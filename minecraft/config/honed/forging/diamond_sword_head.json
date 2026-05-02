@@ -1,0 +1,7 @@
+﻿{
+  "id": "honed:diamond_sword_head",
+  "inputItem": "minecraft:diamond",
+  "materialId": "honed:diamond",
+  "outputPartType": "sword_head",
+  "tier": 3
+}

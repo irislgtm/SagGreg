@@ -1,0 +1,11 @@
+{
+  "id": "honed:grounded",
+  "displayName": "Grounded",
+  "description": "Earthbound power: flat mining speed and attack damage per level.",
+  "effectType": "GROUNDED",
+  "params": { "miningBonus": 1.5, "attackBonus": 0.5 },
+  "synergies": ["honed:reinforced", "honed:shattering"],
+  "conflicts": [],
+  "synergyMultiplier": 1.15,
+  "conflictMultiplier": 0.50
+}

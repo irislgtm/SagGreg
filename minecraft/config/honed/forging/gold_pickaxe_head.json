@@ -1,0 +1,7 @@
+﻿{
+  "id": "honed:gold_pickaxe_head",
+  "inputItem": "ore:ingotGold",
+  "materialId": "honed:gold",
+  "outputPartType": "pickaxe_head",
+  "tier": 0
+}

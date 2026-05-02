@@ -1,0 +1,11 @@
+{
+  "id": "honed:beheading",
+  "displayName": "Beheading",
+  "description": "Killing blows have a 10% chance per level to drop a mob skull.",
+  "effectType": "BEHEADING",
+  "params": { "chance": 0.10 },
+  "synergies": ["honed:opportunist"],
+  "conflicts": [],
+  "synergyMultiplier": 1.30,
+  "conflictMultiplier": 0.50
+}

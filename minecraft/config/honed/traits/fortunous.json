@@ -1,0 +1,11 @@
+{
+  "id": "honed:fortunous",
+  "displayName": "Fortunous",
+  "description": "Block drops have a 10% chance per level to be duplicated.",
+  "effectType": "FORTUNOUS",
+  "params": { "chance": 0.10 },
+  "synergies": ["honed:experienced"],
+  "conflicts": ["honed:autosmelt"],
+  "synergyMultiplier": 1.15,
+  "conflictMultiplier": 0.50
+}

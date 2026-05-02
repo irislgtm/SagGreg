@@ -1,0 +1,11 @@
+{
+  "id": "honed:overclocked",
+  "displayName": "Overclocked",
+  "description": "Attack speed +25% per level, but durability drains 15% faster.",
+  "effectType": "OVERCLOCKED",
+  "params": { "speedBonus": 0.25, "durabilityPenalty": 0.15 },
+  "synergies": ["honed:wrothful"],
+  "conflicts": ["honed:reinforced"],
+  "synergyMultiplier": 1.15,
+  "conflictMultiplier": 0.70
+}

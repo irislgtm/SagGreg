@@ -1,0 +1,17 @@
+filename = 'GregTech Wood Processing-1.12.2-1.2.5-beta.jar'
+name = 'GTWoodProcessing'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.12.2', '1.12.2' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '1.2.5'
+
+[download]
+hash = 'c4805746dff4bfb3b9a8b1fe233810748896d558118cae4879529dc4c7772ad13cca32f6ba70ab5d59f8117f1f4cfaba77651fef654df0aaa5ddb8d9e0db1735'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/LRBGeIQP/versions/NOPLjabl/GregTech Wood Processing-1.12.2-1.2.5-beta.jar'
+
+[update.modrinth]
+mod-id = 'LRBGeIQP'
+version = 'NOPLjabl'

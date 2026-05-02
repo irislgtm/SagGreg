@@ -1,0 +1,17 @@
+filename = 'gregicprobe-1.4.5.jar'
+name = 'Gregic Probe: CEu'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'gregicprobe-1.4.5.jar'
+
+[download]
+hash = '3f4c7100b928655cb69602eb8d8b1330dec14a89'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7394014
+project-id = 1109784

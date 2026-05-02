@@ -1,0 +1,11 @@
+{
+  "id": "honed:reinforced",
+  "displayName": "Reinforced",
+  "description": "Increases tool durability by 50% per level.",
+  "effectType": "REINFORCED",
+  "params": { "durabilityBonus": 0.50 },
+  "synergies": ["honed:grounded"],
+  "conflicts": ["honed:overclocked", "honed:shattering"],
+  "synergyMultiplier": 1.10,
+  "conflictMultiplier": 0.60
+}

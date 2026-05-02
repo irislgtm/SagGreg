@@ -1,0 +1,11 @@
+{
+  "id": "honed:opportunist",
+  "displayName": "Opportunist",
+  "description": "Deals bonus magic damage to enemies below half health.",
+  "effectType": "OPPORTUNIST",
+  "params": { "bonus": 1.5 },
+  "synergies": ["honed:frostbite", "honed:bleed", "honed:beheading"],
+  "conflicts": [],
+  "synergyMultiplier": 1.20,
+  "conflictMultiplier": 0.50
+}

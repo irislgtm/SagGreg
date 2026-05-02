@@ -1,0 +1,17 @@
+filename = 'gregtechfoodoption-1.12.2-1.12.8.jar'
+name = 'GregTech Food Option'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'gregtechfoodoption-1.12.2-1.12.8.jar'
+
+[download]
+hash = 'c8525acd4e30900e231ae4216d347a4642e8f1d7'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7449314
+project-id = 477021

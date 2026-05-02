@@ -1,0 +1,7 @@
+﻿{
+  "id": "honed:gold_binder",
+  "inputItem": "ore:ingotGold",
+  "materialId": "honed:gold",
+  "outputPartType": "binder",
+  "tier": 0
+}

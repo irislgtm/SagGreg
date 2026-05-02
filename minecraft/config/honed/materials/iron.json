@@ -1,0 +1,21 @@
+{
+  "id": "honed:iron",
+  "displayName": "Iron",
+  "tier": 2,
+  "processingType": "FORGE",
+  "color": "#CCCCCC",
+  "stats": {
+    "speed": 6.0,
+    "durability": 250,
+    "harvestLevel": 2,
+    "attackDamage": 5.0,
+    "attackSpeed": 1.6,
+    "enchantability": 14,
+    "handleMultiplier": 1.0
+  },
+  "traitIds": ["honed:durability_mult"],
+  "forgingInput": "ore:ingotIron",
+  "workingTempMin": 800,
+  "workingTempMax": 1200,
+  "meltingTemp": 1500
+}

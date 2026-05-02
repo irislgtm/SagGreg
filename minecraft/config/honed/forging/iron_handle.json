@@ -1,0 +1,7 @@
+﻿{
+  "id": "honed:iron_handle",
+  "inputItem": "ore:ingotIron",
+  "materialId": "honed:iron",
+  "outputPartType": "handle",
+  "tier": 2
+}

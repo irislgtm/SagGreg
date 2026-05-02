@@ -1,0 +1,11 @@
+{
+  "id": "honed:momentum",
+  "displayName": "Momentum",
+  "description": "Mining in quick succession builds streak stacks granting Haste.",
+  "effectType": "MOMENTUM",
+  "params": {},
+  "synergies": ["honed:shattering"],
+  "conflicts": [],
+  "synergyMultiplier": 1.20,
+  "conflictMultiplier": 0.50
+}

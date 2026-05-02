@@ -1,0 +1,11 @@
+{
+  "id": "honed:infernal",
+  "displayName": "Infernal",
+  "description": "Sets targets ablaze. Applies Wither if already burning.",
+  "effectType": "INFERNAL",
+  "params": { "fireDuration": 3.0 },
+  "synergies": ["honed:thunderstrike"],
+  "conflicts": ["honed:venom", "honed:frostbite", "honed:aquatic"],
+  "synergyMultiplier": 1.20,
+  "conflictMultiplier": 0.40
+}

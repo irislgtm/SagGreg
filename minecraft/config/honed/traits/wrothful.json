@@ -1,0 +1,11 @@
+{
+  "id": "honed:wrothful",
+  "displayName": "Wrothful",
+  "description": "Builds stacks of fury on repeated hits. Max 7 stacks before reset.",
+  "effectType": "WROTHFUL",
+  "params": { "stackFactor": 1.0 },
+  "synergies": ["honed:overclocked"],
+  "conflicts": ["honed:bouncy"],
+  "synergyMultiplier": 1.20,
+  "conflictMultiplier": 0.60
+}

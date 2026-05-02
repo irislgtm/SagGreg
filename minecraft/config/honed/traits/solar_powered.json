@@ -1,0 +1,11 @@
+{
+  "id": "honed:solar_powered",
+  "displayName": "Solar Powered",
+  "description": "Grants Haste in daylight when the sky is visible. Speed at level 2+.",
+  "effectType": "SOLAR_POWERED",
+  "params": {},
+  "synergies": ["honed:autosmelt"],
+  "conflicts": ["honed:aquatic"],
+  "synergyMultiplier": 1.15,
+  "conflictMultiplier": 0.40
+}

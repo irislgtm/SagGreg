@@ -1,0 +1,7 @@
+﻿{
+  "id": "honed:iron_hoe_head",
+  "inputItem": "ore:ingotIron",
+  "materialId": "honed:iron",
+  "outputPartType": "hoe_head",
+  "tier": 2
+}

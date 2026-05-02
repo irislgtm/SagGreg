@@ -1,0 +1,11 @@
+{
+  "id": "honed:bouncy",
+  "displayName": "Bouncy",
+  "description": "Launches enemies with knockback proportional to dealt damage.",
+  "effectType": "BOUNCY",
+  "params": { "factor": 0.15 },
+  "synergies": [],
+  "conflicts": ["honed:wrothful"],
+  "synergyMultiplier": 1.10,
+  "conflictMultiplier": 0.60
+}
